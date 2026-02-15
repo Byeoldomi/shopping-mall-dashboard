@@ -1,0 +1,34 @@
+src/application/use-cases/customer/GetCustomerListUseCase.test.ts(32,9): error TS2741: Property 'findById' is missing in type '{ findAll: Mock<Procedure>; getStats: Mock<Procedure>; }' but required in type 'ICustomerRepository'.
+src/application/use-cases/customer/GetCustomerStatsUseCase.test.ts(17,9): error TS2741: Property 'findById' is missing in type '{ findAll: Mock<Procedure>; getStats: Mock<Procedure>; }' but required in type 'ICustomerRepository'.
+src/application/use-cases/dashboard/GetDashboardSummaryUseCase.test.ts(35,13): error TS2322: Type '"processing"' is not assignable to type 'OrderStatus'.
+src/application/use-cases/product/GetProductsUseCase.test.ts(11,9): error TS2741: Property 'updatedAt' is missing in type '{ id: string; name: string; category: "electronics"; price: number; stock: number; status: "normal"; createdAt: string; }' but required in type 'Product'.
+src/application/use-cases/product/GetProductsUseCase.test.ts(20,9): error TS2741: Property 'updatedAt' is missing in type '{ id: string; name: string; category: "clothing"; price: number; stock: number; status: "low_stock"; createdAt: string; }' but required in type 'Product'.
+src/application/use-cases/product/GetProductsUseCase.test.ts(32,9): error TS2739: Type '{ findAll: Mock<Procedure>; findById: Mock<Procedure>; delete: Mock<Procedure>; deleteMany: Mock<Procedure>; }' is missing the following properties from type 'IProductRepository': save, update
+src/domain/errors/AuthError.test.ts(2,21): error TS2305: Module '"./AuthError"' has no exported member 'LinkError'.
+src/infrastructure/repositories/SupabaseDashboardRepository.ts(51,17): error TS2322: Type '"shipped"' is not assignable to type 'OrderStatus'.
+src/infrastructure/repositories/SupabaseDashboardRepository.ts(60,17): error TS2322: Type '"processing"' is not assignable to type 'OrderStatus'.
+src/infrastructure/repositories/SupabaseDashboardRepository.ts(78,17): error TS2322: Type '"processing"' is not assignable to type 'OrderStatus'.
+src/presentation/components/dashboard/DashboardCharts.tsx(52,33): error TS2322: Type '(value: number) => [string, "매출"]' is not assignable to type 'Formatter<number, "매출"> & ((value: number, name: "매출", item: Payload<number, "매출">, index: number, payload: Payload<number, "매출">[]) => ReactNode | [...])'.
+  Type '(value: number) => [string, "매출"]' is not assignable to type 'Formatter<number, "매출">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+src/presentation/components/domain/order/OrderStatusBadge.tsx(9,7): error TS2739: Type '{ pending: { label: string; className: string; }; paid: { label: string; className: string; }; shipping: { label: string; className: string; }; delivered: { label: string; className: string; }; }' is missing the following properties from type 'Record<OrderStatus, { label: string; className: string; }>': preparing, cancelled
+src/presentation/components/domain/sales/DailySalesChart.tsx(51,33): error TS2322: Type '(value: number) => [string, "매출액"]' is not assignable to type 'Formatter<number, "매출액"> & ((value: number, name: "매출액", item: Payload<number, "매출액">, index: number, payload: Payload<number, "매출액">[]) => ReactNode | [...])'.
+  Type '(value: number) => [string, "매출액"]' is not assignable to type 'Formatter<number, "매출액">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+src/presentation/components/domain/sales/DailySalesChart.tsx(52,33): error TS2322: Type '(dateStr: string) => string' is not assignable to type '((label: ReactNode, payload: readonly Payload<number, "매출액">[]) => ReactNode) & ((label: any, payload: Payload<number, "매출액">[]) => ReactNode)'.
+  Type '(dateStr: string) => string' is not assignable to type '(label: ReactNode, payload: readonly Payload<number, "매출액">[]) => ReactNode'.
+    Types of parameters 'dateStr' and 'label' are incompatible.
+      Type 'ReactNode' is not assignable to type 'string'.
+        Type 'undefined' is not assignable to type 'string'.
+src/presentation/components/domain/sales/RegionalSalesChart.tsx(34,33): error TS2322: Type '(value: number) => [string, "비중"]' is not assignable to type 'Formatter<number, "비중"> & ((value: number, name: "비중", item: Payload<number, "비중">, index: number, payload: Payload<number, "비중">[]) => ReactNode | [...])'.
+  Type '(value: number) => [string, "비중"]' is not assignable to type 'Formatter<number, "비중">'.
+    Types of parameters 'value' and 'value' are incompatible.
+      Type 'number | undefined' is not assignable to type 'number'.
+        Type 'undefined' is not assignable to type 'number'.
+src/presentation/hooks/useDashboardViewModel.test.ts(27,13): error TS2322: Type '"processing"' is not assignable to type 'OrderStatus'.
+src/presentation/hooks/useOrderListViewModel.ts(8,79): error TS2345: Argument of type '{ all: number; pending: number; paid: number; shipping: number; delivered: number; }' is not assignable to parameter of type 'Record<OrderStatus | "all", number> | (() => Record<OrderStatus | "all", number>)'.
+  Type '{ all: number; pending: number; paid: number; shipping: number; delivered: number; }' is missing the following properties from type 'Record<OrderStatus | "all", number>': preparing, cancelled
